@@ -1,0 +1,6 @@
+{
+  "name": "심야24 편의점 — 진상 손님 검수 게임",
+  "description": "심야 편의점 야간 알바가 되어 손님의 신분증·영수증·쿠폰·택배 송장의 모순을 찾아 승인하거나 거절하는 단일 index.html 웹 게임",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
